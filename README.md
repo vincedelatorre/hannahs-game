@@ -1,6 +1,6 @@
 # Hannah's Game — Pearl Cove starting zone kit
 
-## [▶ Play Hannah's Game](https://vincedelatorre.github.io/hannhas-game/)
+## [▶ Play Hannah's Game](https://vincedelatorre.github.io/hannahs-game/)
 
 A browser prototype of Pearl Cove: explore the beach and clubhouse, collect glowing
 shells, ride the water slide, refill the tide pools with water power, cheer up the
